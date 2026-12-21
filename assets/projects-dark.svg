@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="830" viewBox="0 0 1180 830" role="img" aria-labelledby="title" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">Selected projects by Haresh Sainaath</title>
+<defs><linearGradient id="holo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#66e5d3"/><stop offset=".48" stop-color="#b6a0ff"/><stop offset="1" stop-color="#edbd70"/></linearGradient><linearGradient id="sheen"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#26364b" stroke-width=".6"/></pattern></defs>
+<style>.pulse{animation:pulse 3s ease-in-out infinite}.id-card{transform-origin:260px 390px;animation:cardFloat 9s ease-in-out infinite}.shine{animation:shine 7s ease-in-out infinite}.edge{stroke-dasharray:80 1000;animation:edge 12s linear infinite}.project{animation:levitate 7s ease-in-out infinite;animation-delay:var(--delay,0s)}.circuit{stroke-dasharray:12 140;animation:circuit 9s linear infinite}.orbit{transform-origin:260px 337px;animation:orbit 32s linear infinite}.cursor{animation:blink 1.2s steps(1) infinite}.phase-a{animation:phaseA 12s infinite}.phase-b{opacity:0;animation:phaseB 12s infinite}.phase-c{opacity:0;animation:phaseC 12s infinite}@keyframes cardFloat{0%,100%{transform:perspective(1100px) rotateY(-9deg) rotateX(5deg) rotateZ(-2deg) translateY(-5px)}50%{transform:perspective(1100px) rotateY(9deg) rotateX(-4deg) rotateZ(2deg) translateY(7px)}}@keyframes shine{0%,20%{transform:translateX(-500px)}70%,100%{transform:translateX(900px)}}@keyframes edge{to{stroke-dashoffset:-2160}}@keyframes circuit{to{stroke-dashoffset:-608}}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.3}}@keyframes blink{50%{opacity:0}}@keyframes levitate{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@keyframes phaseA{0%,28%,100%{opacity:1}33%,95%{opacity:0}}@keyframes phaseB{0%,28%,66%,100%{opacity:0}33%,61%{opacity:1}}@keyframes phaseC{0%,61%,100%{opacity:0}66%,95%{opacity:1}}@keyframes travel{from{stroke-dashoffset:var(--start)}to{stroke-dashoffset:var(--end)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.snake{display:none}}</style>
+<rect x="1" y="1" width="1178" height="828" rx="22" fill="#090e1a" stroke="#26364b"/>
+<text x="36" y="38" font-size="11" fill="#66e5d3" font-family="monospace" letter-spacing="1.5">SELECTED WORK / PUBLIC BUILDS</text>
+<text x="36" y="82" font-size="28" fill="#edf4ff" font-weight="700">From ideas to working systems.</text>
+<g class="project" style="--delay:-0.0s">
+<rect x="30" y="110" width="554" height="212" rx="14" fill="#101a2b" stroke="#26364b"/>
+<path class="circuit" d="M52 111H562" fill="none" stroke="#66e5d3" opacity=".7"/>
+<text x="52" y="140" font-size="10" fill="#66e5d3" font-family="monospace" letter-spacing="1.5">01 / LIVE WEBSITE</text>
+<text x="52" y="176" font-size="25" fill="#edf4ff" font-weight="700">Manastej</text>
+<text x="52" y="209" font-size="16" fill="#a3b4cd" >A Next.js marketing site with public</text>
+<text x="52" y="231" font-size="16" fill="#a3b4cd" >pages and a one-minute MVP tour.</text>
+<text x="52" y="267" font-size="12" fill="#66e5d3" font-family="monospace">Next.js / React / TypeScript</text>
+<path d="M52 283H562" stroke="#26364b"/>
+<text x="52" y="305" font-size="12" fill="#7086a5" >Live · manastej-landing-page</text>
+</g>
+<g class="project" style="--delay:-1.1s">
+<rect x="596" y="110" width="554" height="212" rx="14" fill="#101a2b" stroke="#26364b"/>
+<path class="circuit" d="M618 111H1128" fill="none" stroke="#b6a0ff" opacity=".7"/>
+<text x="618" y="140" font-size="10" fill="#b6a0ff" font-family="monospace" letter-spacing="1.5">02 / AI &amp; ML</text>
+<text x="618" y="176" font-size="25" fill="#edf4ff" font-weight="700">ReliefStream</text>
+<text x="618" y="209" font-size="16" fill="#a3b4cd" >Flood rescue requests with extraction,</text>
+<text x="618" y="231" font-size="16" fill="#a3b4cd" >deduplication, a map, and volunteers.</text>
+<text x="618" y="267" font-size="12" fill="#b6a0ff" font-family="monospace">Python / FastAPI / Leaflet</text>
+<path d="M618 283H1128" stroke="#26364b"/>
+<text x="618" y="305" font-size="12" fill="#7086a5" >Public · reliefstream</text>
+</g>
+<g class="project" style="--delay:-2.2s">
+<rect x="30" y="340" width="554" height="212" rx="14" fill="#101a2b" stroke="#26364b"/>
+<path class="circuit" d="M52 341H562" fill="none" stroke="#66e5d3" opacity=".7"/>
+<text x="52" y="370" font-size="10" fill="#66e5d3" font-family="monospace" letter-spacing="1.5">03 / LLM SYSTEMS</text>
+<text x="52" y="406" font-size="25" fill="#edf4ff" font-weight="700">ForgeBot</text>
+<text x="52" y="439" font-size="16" fill="#a3b4cd" >A builder prototype with local document</text>
+<text x="52" y="461" font-size="16" fill="#a3b4cd" >ingestion and short retained notes.</text>
+<text x="52" y="497" font-size="12" fill="#66e5d3" font-family="monospace">React / Vite / Python</text>
+<path d="M52 513H562" stroke="#26364b"/>
+<text x="52" y="535" font-size="12" fill="#7086a5" >Public · LLM_Forgebot</text>
+</g>
+<g class="project" style="--delay:-3.3000000000000003s">
+<rect x="596" y="340" width="554" height="212" rx="14" fill="#101a2b" stroke="#26364b"/>
+<path class="circuit" d="M618 341H1128" fill="none" stroke="#b6a0ff" opacity=".7"/>
+<text x="618" y="370" font-size="10" fill="#b6a0ff" font-family="monospace" letter-spacing="1.5">04 / MOBILE</text>
+<text x="618" y="406" font-size="25" fill="#edf4ff" font-weight="700">Transaction Tracker</text>
+<text x="618" y="439" font-size="16" fill="#a3b4cd" >Local debit and credit records with</text>
+<text x="618" y="461" font-size="16" fill="#a3b4cd" >an SMS transaction parser.</text>
+<text x="618" y="497" font-size="12" fill="#b6a0ff" font-family="monospace">Flutter / Dart / Riverpod</text>
+<path d="M618 513H1128" stroke="#26364b"/>
+<text x="618" y="535" font-size="12" fill="#7086a5" >Public · tracker-app</text>
+</g>
+<g class="project" style="--delay:-4.4s">
+<rect x="30" y="570" width="554" height="212" rx="14" fill="#101a2b" stroke="#26364b"/>
+<path class="circuit" d="M52 571H562" fill="none" stroke="#66e5d3" opacity=".7"/>
+<text x="52" y="600" font-size="10" fill="#66e5d3" font-family="monospace" letter-spacing="1.5">05 / FULL-STACK</text>
+<text x="52" y="636" font-size="25" fill="#edf4ff" font-weight="700">HomeRelay</text>
+<text x="52" y="669" font-size="16" fill="#a3b4cd" >A household task board where ownership</text>
+<text x="52" y="691" font-size="16" fill="#a3b4cd" >moves only after an accepted handoff.</text>
+<text x="52" y="727" font-size="12" fill="#66e5d3" font-family="monospace">Python / FastAPI / SQLite</text>
+<path d="M52 743H562" stroke="#26364b"/>
+<text x="52" y="765" font-size="12" fill="#7086a5" >Public · homerelay</text>
+</g>
+<g class="project" style="--delay:-5.5s">
+<rect x="596" y="570" width="554" height="212" rx="14" fill="#101a2b" stroke="#26364b"/>
+<path class="circuit" d="M618 571H1128" fill="none" stroke="#b6a0ff" opacity=".7"/>
+<text x="618" y="600" font-size="10" fill="#b6a0ff" font-family="monospace" letter-spacing="1.5">06 / LIVE WEBSITE</text>
+<text x="618" y="636" font-size="25" fill="#edf4ff" font-weight="700">Lytic Sovereign Signal</text>
+<text x="618" y="669" font-size="16" fill="#a3b4cd" >A company site with scroll-driven</text>
+<text x="618" y="691" font-size="16" fill="#a3b4cd" >logistics storytelling and contact.</text>
+<text x="618" y="727" font-size="12" fill="#b6a0ff" font-family="monospace">Next.js / TypeScript / GSAP</text>
+<path d="M618 743H1128" stroke="#26364b"/>
+<text x="618" y="765" font-size="12" fill="#7086a5" >Public · lytic-sovereign-signal</text>
+</g>
+<text x="36" y="812" font-size="11" fill="#a3b4cd" font-family="monospace" letter-spacing="1.5">BUILT WITH CURIOSITY. ENGINEERED WITH INTENT.</text>
+</svg>

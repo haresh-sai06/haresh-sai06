@@ -1,0 +1,91 @@
+{
+  "username": "haresh-sai06",
+  "name": "Haresh Sainaath",
+  "monogram": "HS",
+  "role": "AI & ML ENGINEER",
+  "role_line": "AI & ML Engineer",
+  "location": "COIMBATORE / INDIA",
+  "kicker": "HS / DIGITAL IDENTITY",
+  "status": "ALWAYS BUILDING SYSTEMS",
+  "headline_kicker": "01 / SYSTEMS OVER FEATURES.",
+  "line_one": "I build systems.",
+  "line_two": "Not just screens.",
+  "terminal": "$ ./haresh --build",
+  "phases": [
+    "Frontend systems + motion design",
+    "APIs, data, and real-time tools",
+    "LLM retrieval and automation"
+  ],
+  "stack_line": "Next.js · React · TypeScript · Python",
+  "learning": "LEARNING / SHIPPING / REPEATING",
+  "school": "SKCT · B.E. AI & ML · 2024–2028",
+  "school_detail": "Coimbatore, India · Open to building globally",
+  "footer": "SYSTEMS OVER FEATURES.",
+  "projects_kicker": "SELECTED WORK / PUBLIC BUILDS",
+  "projects_title": "From ideas to working systems.",
+  "projects_footer": "BUILT WITH CURIOSITY. ENGINEERED WITH INTENT.",
+  "toolkit_kicker": "TOOLKIT / CONNECTED BY CURIOSITY",
+  "toolkit_title": "Different tools. One builder.",
+  "toolkit": [
+    {
+      "title": "01 / INTELLIGENCE",
+      "lines": ["Python · LangChain", "RAG · retrieval", "Voice agents", "Model tooling"]
+    },
+    {
+      "title": "02 / EXPERIENCES",
+      "lines": ["Next.js · React", "TypeScript · Tailwind", "Framer Motion · GSAP", "Flutter · React Native"]
+    },
+    {
+      "title": "03 / DATA",
+      "lines": ["Node.js · FastAPI", "Supabase · Firebase", "PostgreSQL · Prisma", "SQLite"]
+    },
+    {
+      "title": "04 / SYSTEMS",
+      "lines": ["Rust · Tauri", "Desktop tools", "Edge-ready APIs", "CI and deploys"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Manastej",
+      "category": "01 / LIVE WEBSITE",
+      "lines": ["A Next.js marketing site with public", "pages and a one-minute MVP tour."],
+      "stack": "Next.js / React / TypeScript",
+      "context": "Live · manastej-landing-page"
+    },
+    {
+      "name": "ReliefStream",
+      "category": "02 / AI & ML",
+      "lines": ["Flood rescue requests with extraction,", "deduplication, a map, and volunteers."],
+      "stack": "Python / FastAPI / Leaflet",
+      "context": "Public · reliefstream"
+    },
+    {
+      "name": "ForgeBot",
+      "category": "03 / LLM SYSTEMS",
+      "lines": ["A builder prototype with local document", "ingestion and short retained notes."],
+      "stack": "React / Vite / Python",
+      "context": "Public · LLM_Forgebot"
+    },
+    {
+      "name": "Transaction Tracker",
+      "category": "04 / MOBILE",
+      "lines": ["Local debit and credit records with", "an SMS transaction parser."],
+      "stack": "Flutter / Dart / Riverpod",
+      "context": "Public · tracker-app"
+    },
+    {
+      "name": "HomeRelay",
+      "category": "05 / FULL-STACK",
+      "lines": ["A household task board where ownership", "moves only after an accepted handoff."],
+      "stack": "Python / FastAPI / SQLite",
+      "context": "Public · homerelay"
+    },
+    {
+      "name": "Lytic Sovereign Signal",
+      "category": "06 / LIVE WEBSITE",
+      "lines": ["A company site with scroll-driven", "logistics storytelling and contact."],
+      "stack": "Next.js / TypeScript / GSAP",
+      "context": "Public · lytic-sovereign-signal"
+    }
+  ]
+}
