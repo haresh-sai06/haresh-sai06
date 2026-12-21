@@ -535,14 +535,11 @@ def inject_defs(svg, defs_markup, css):
 
 
 PROJECT_VIS = {
-    "Manastej": {"icon": "heart", "stack": ["nextjs", "reactnative", "expo", "supabase"], "desc": "Mental-health platform: web, mobile, admin & hiring apps."},
-    "Nexa Ride": {"icon": "car", "stack": ["reactnative", "aws"], "desc": "Ride-hailing app across 15+ screens, on the Apple App Store."},
-    "Phalanx": {"icon": "shield", "stack": ["langgraph", "playwright"], "desc": "Multi-persona agents test app flows & flag security issues."},
-    "DocPilot": {"icon": "docsearch", "stack": ["langgraph", "qdrant", "fastapi"], "desc": "FastAPI docs Q&A with hybrid search, reranking & citations."},
-    "ReliefStream": {"icon": "lifebuoy", "stack": ["fastapi", "ollama"], "desc": "Social rescue posts turned into a live flood-rescue map."},
-    "AURA": {"icon": "eye", "stack": ["mediapipe", "onnx", "fastapi"], "desc": "On-device driver-safety copilot with local RAG alerts."},
-    "AeroOps": {"icon": "plane", "stack": ["spark", "springboot", "redis"], "desc": "Flight-delay & engine-life models on 1.66M flights."},
-    "REEL2Notes": {"icon": "play", "stack": ["python", "ollama", "fastapi", "docker"], "desc": "Tech reels turned into structured study notes, locally."},
+    "DocPilot": {"icon": "docsearch", "stack": ["langgraph", "qdrant", "fastapi", "react"], "desc": "FastAPI docs Q&A: hybrid search, reranking & citations."},
+    "REEL2Notes": {"icon": "play", "stack": ["python", "ollama", "fastapi", "docker"], "desc": "Saved tech reels turned into Obsidian study notes, locally."},
+    "Phalanx": {"icon": "shield", "stack": ["python", "langgraph", "playwright"], "desc": "LangGraph agents drive Playwright to test flows & flag bugs."},
+    "Foundry": {"icon": "layers", "stack": ["python", "ollama", "fastapi"], "desc": "Local-first agent platform: LiteLLM routing, Ollama & MCP tools."},
+    "AURA": {"icon": "eye", "stack": ["python", "mediapipe", "opencv", "fastapi"], "desc": "On-device driver-safety prototype with drowsiness alerts."},
 }
 
 
@@ -557,61 +554,50 @@ def icon_badge(name, cx, cy, r, c, anim=""):
 
 def projects_bento(profile, c):
     theme = icon_theme_colors(c)
-    w, h = 1200, 720
-    all_keys = [k for v in PROJECT_VIS.values() for k in v["stack"]]
-    s = [svg_open(w, h, "Selected builds: Manastej, Nexa Ride, Phalanx, DocPilot, ReliefStream, AURA, AeroOps, REEL2Notes", c)]
-    s = [inject_defs(s[0], logo_defs(all_keys), EXTRA_CSS)]
+    w = 1200
+    items = profile["projects"]
+    n = len(items)
+    top, ch, gap = 92, 200, 16
+    rows = (n + 2) // 3
+    h = top + rows * ch + (rows - 1) * gap + 44
+    all_keys = [k for p in items for k in PROJECT_VIS[p["name"]]["stack"]]
+    names = ", ".join(p["name"] for p in items)
+    s = [inject_defs(svg_open(w, h, "Selected builds: " + names, c), logo_defs(all_keys), EXTRA_CSS)]
 
     s += [
         f'<rect x="36" y="34" width="12" height="12" rx="3" fill="{c["accent"]}"/>',
         sans_text(60, 48, profile["projects_title"], c["text"], 28, 800, extra='letter-spacing="-0.6"'),
-        mono_label(w - 36, 47, "08", c["accent"], 14, anchor="end", extra='font-weight="700"'),
+        mono_label(w - 36, 47, f"{n:02d}", c["accent"], 14, anchor="end", extra='font-weight="700"'),
         f'<line x1="36" y1="70" x2="{w-36}" y2="70" stroke="{c["border"]}" stroke-width="1"/>',
     ]
 
-    # Flagship row
-    for i, fp in enumerate(profile["flagships"]):
-        vis = PROJECT_VIS[fp["name"]]
-        x = 36 + i * 574
-        y, cw, ch = 92, 554, 190
-        s += [
-            f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14" fill="{c["surface"]}" stroke="{c["border_strong"]}" stroke-width="1.2"/>',
-            f'<rect x="{x}" y="{y+22}" width="3.5" height="146" rx="2" fill="{c["accent"]}"/>',
-        ]
-        s += icon_badge(vis["icon"], x + 66, y + 70, 32, c, f"{i * 0.8}s")
-        s += [
-            sans_text(x + 116, y + 64, fp["name"], c["text"], 26, 800, extra='letter-spacing="-0.4"'),
-            mono_label(x + 117, y + 88, fp["badge"], c["accent"], 10, extra='font-weight="600"'),
-            sans_text(x + 116, y + 118, vis["desc"], c["text2"], 14, 400),
-            mono_label(x + cw - 22, y + 30, fp["meta"], c["dim"], 9.2, anchor="end", tracking=0.5),
-        ]
-        s += stack_icons(vis["stack"], x + 116, y + 132, 24, theme, c, gap=44, label=True)
-        # animated connector dots from badge to stack
-        s.append(f'<path class="dashflow" d="M{x+66},{y+104} L{x+66},{y+150} L{x+108},{y+150}" fill="none" stroke="{c["accent"]}" stroke-width="1.4" opacity="0.7"/>')
-
-    # 3x2 grid
-    for idx, p in enumerate(profile["projects"]):
+    for idx, p in enumerate(items):
         vis = PROJECT_VIS[p["name"]]
-        col, row = idx % 3, idx // 3
-        cw, ch = 362, 192
-        x = 36 + col * 383
-        y = 302 + row * 208
+        row = idx // 3
+        in_row = min(3, n - row * 3)
+        cw = (w - 72 - (in_row - 1) * 21) / in_row
+        col = idx % 3
+        x = 36 + col * (cw + 21)
+        y = top + row * (ch + gap)
+        wide = in_row < 3
         s += [
-            f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="13" fill="{c["surface"]}" stroke="{c["border"]}" stroke-width="1"/>',
+            f'<rect x="{x:.1f}" y="{y}" width="{cw:.1f}" height="{ch}" rx="13" fill="{c["surface"]}" stroke="{c["border"]}" stroke-width="1"/>',
         ]
-        s += icon_badge(vis["icon"], x + 44, y + 46, 24, c, f"{(idx + 2) * 0.45}s")
+        s += icon_badge(vis["icon"], x + 44, y + 48, 24, c, f"{idx * 0.45}s")
         s += [
-            sans_text(x + 82, y + 44, p["name"], c["text"], 21, 800, extra='letter-spacing="-0.3"'),
-            mono_label(x + 83, y + 63, p["category"], c["muted"], 9.2, tracking=0.8),
-            sans_text(x + 20, y + 98, vis["desc"], c["text2"], 13.2, 400),
-            f'<line x1="{x+20}" y1="{y+114}" x2="{x+cw-20}" y2="{y+114}" stroke="{c["border"]}" stroke-width="1"/>',
+            sans_text(x + 82, y + 46, p["name"], c["text"], 21, 800, extra='letter-spacing="-0.3"'),
+            mono_label(x + 83, y + 65, p["category"], c["muted"], 9.2, tracking=0.8),
+            mono_label(x + cw - 20, y + 30, p["repo"], c["dim"], 9.2, anchor="end", tracking=0.4),
+            sans_text(x + 20, y + 100, vis["desc"], c["text2"], 13.2 if not wide else 14, 400),
+            f'<line x1="{x+20:.1f}" y1="{y+116}" x2="{x+cw-20:.1f}" y2="{y+116}" stroke="{c["border"]}" stroke-width="1"/>',
         ]
-        s += stack_icons(vis["stack"], x + 20, y + 126, 22, theme, c, gap=40, label=True)
+        s += stack_icons(vis["stack"], x + 20, y + 128, 22, theme, c, gap=40, label=True)
 
+    fy = h - 26
     s += [
-        f'<line x1="36" y1="694" x2="{w-36}" y2="694" stroke="{c["border"]}" stroke-width="1"/>',
-        mono_label(36, 710, profile["projects_footer"], c["dim"], 10),
-        mono_label(w - 36, 710, "↓", c["accent"], 14, anchor="end"),
+        f'<line x1="36" y1="{fy}" x2="{w-36}" y2="{fy}" stroke="{c["border"]}" stroke-width="1"/>',
+        mono_label(36, fy + 16, profile["projects_footer"], c["dim"], 10),
+        mono_label(w - 36, fy + 16, "↓", c["accent"], 14, anchor="end"),
         "</svg>",
     ]
     return "\n".join(s)
@@ -865,19 +851,18 @@ def activity_heatmap(snapshot, c):
 def projects_mobile(profile, c):
     theme = icon_theme_colors(c)
     w = 480
-    items = [(fp["name"], fp.get("badge", ""), fp["meta"]) for fp in profile["flagships"]] + \
-            [(p["name"], p["category"], "") for p in profile["projects"]]
-    ch, gap = 150, 14
+    items = profile["projects"]
+    ch, gap = 166, 14
     top = 64
     h = top + len(items) * (ch + gap) + 12
-    all_keys = [k for v in PROJECT_VIS.values() for k in v["stack"]]
-    s = [inject_defs(svg_open(w, h, "Selected builds: " + ", ".join(n for n, _, _ in items), c), logo_defs(all_keys), EXTRA_CSS)]
+    all_keys = [k for p in items for k in PROJECT_VIS[p["name"]]["stack"]]
+    s = [inject_defs(svg_open(w, h, "Selected builds: " + ", ".join(p["name"] for p in items), c), logo_defs(all_keys), EXTRA_CSS)]
     s += [
         f'<rect x="22" y="26" width="11" height="11" rx="3" fill="{c["accent"]}"/>',
         sans_text(44, 38, profile["projects_title"], c["text"], 22, 800, extra='letter-spacing="-0.5"'),
     ]
-    for i, (name, sub, meta) in enumerate(items):
-        vis = PROJECT_VIS[name]
+    for i, p in enumerate(items):
+        vis = PROJECT_VIS[p["name"]]
         x, y, cw = 16, top + i * (ch + gap), w - 32
         s += [
             f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14" fill="{c["surface"]}" stroke="{c["border"]}" stroke-width="1.2"/>',
@@ -885,15 +870,15 @@ def projects_mobile(profile, c):
         ]
         s += icon_badge(vis["icon"], x + 44, y + 40, 24, c, f"{i * 0.4}s")
         s += [
-            sans_text(x + 80, y + 38, name, c["text"], 22, 800, extra='letter-spacing="-0.3"'),
-            mono_label(x + 81, y + 57, sub, c["accent"] if i < 2 else c["muted"], 10, tracking=0.6),
+            sans_text(x + 80, y + 38, p["name"], c["text"], 22, 800, extra='letter-spacing="-0.3"'),
+            mono_label(x + 81, y + 57, p["category"], c["muted"], 10, tracking=0.6),
             sans_text(x + 20, y + 88, vis["desc"], c["text2"], 14, 400),
+            mono_label(x + 20, y + 108, "github.com/haresh-sai06/" + p["repo"], c["accent"], 10.5, tracking=0.3),
         ]
-        # stack logos, no tiny labels needed? keep small labels for recognition
         ix = x + 20
         for k in vis["stack"]:
-            s.append(logo_use(k, ix, y + 102, 28, theme, c))
-            s.append(mono_label(ix + 14, y + 144, LOGOS[k][1], c["muted"], 9.5, anchor="middle", tracking=0.2))
+            s.append(logo_use(k, ix, y + 118, 26, theme, c))
+            s.append(mono_label(ix + 13, y + 158, LOGOS[k][1], c["muted"], 9.5, anchor="middle", tracking=0.2))
             ix += 62
     s.append("</svg>")
     return "\n".join(s)

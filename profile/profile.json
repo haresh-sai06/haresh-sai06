@@ -88,105 +88,67 @@
       ]
     }
   ],
-  "flagships": [
+  "flagships": [],
+  "projects": [
     {
       "index": "01",
-      "name": "Manastej",
-      "badge": "TECHNICAL LEAD · LIVE SITE",
+      "name": "DocPilot",
+      "category": "HYBRID-SEARCH RAG",
+      "repo": "docpilot-rag",
+      "url": "https://github.com/haresh-sai06/docpilot-rag",
       "lines": [
-        "Mental-health platform spanning web, mobile, admin, and hiring apps,",
-        "alongside the live Next.js marketing site and MVP tour."
+        "FastAPI docs Q&A with BM25 + Qdrant hybrid search, reranking & citations."
       ],
-      "stack": [
-        "Next.js",
-        "React Native",
-        "Expo",
-        "Supabase"
-      ],
-      "meta": "manastej-landing-page · In progress"
+      "stack": "LangGraph · Qdrant · FastAPI",
+      "context": "docpilot-rag"
     },
     {
       "index": "02",
-      "name": "Nexa Ride",
-      "badge": "SHIPPED · APPLE APP STORE",
+      "name": "REEL2Notes",
+      "category": "LOCAL AI STUDY-NOTES PIPELINE",
+      "repo": "Reel2Notes",
+      "url": "https://github.com/haresh-sai06/Reel2Notes",
       "lines": [
-        "Ride-hailing mobile app with end-to-end booking flows across 15+ screens,",
-        "built at Dendo and handed off to production maintenance."
+        "Turns saved tech reels into structured Obsidian study notes, locally."
       ],
-      "stack": [
-        "React Native",
-        "AWS",
-        "REST APIs"
-      ],
-      "meta": "Dendo · Apple App Store"
-    }
-  ],
-  "projects": [
+      "stack": "Python · faster-whisper · PaddleOCR · Ollama · FastAPI",
+      "context": "Reel2Notes"
+    },
     {
       "index": "03",
       "name": "Phalanx",
       "category": "AGENTIC QA + SECURITY",
+      "repo": "phalanx",
+      "url": "https://github.com/haresh-sai06/phalanx",
       "lines": [
-        "Multi-persona agents drive Playwright",
-        "sessions to test flows & flag bugs."
+        "LangGraph agents drive Playwright sessions to test flows & flag bugs."
       ],
-      "stack": "LangGraph · Playwright · MCP",
-      "context": "HackFusion 2026 · 20/20 runs"
+      "stack": "Python · LangGraph · Playwright · pytest",
+      "context": "phalanx"
     },
     {
       "index": "04",
-      "name": "DocPilot",
-      "category": "HYBRID-SEARCH RAG",
+      "name": "Foundry",
+      "category": "LOCAL-FIRST AGENT PLATFORM",
+      "repo": "SapSynk-AI",
+      "url": "https://github.com/haresh-sai06/SapSynk-AI",
       "lines": [
-        "FastAPI docs Q&A with BM25 + Qdrant",
-        "hybrid search, reranking & citations."
+        "Local-first agent platform with tiered LLM routing & MCP tools."
       ],
-      "stack": "LangGraph · Qdrant · FastAPI",
-      "context": "Recall@10 0.97 · docpilot-rag"
+      "stack": "Python · LiteLLM · Ollama · MCP · FastAPI",
+      "context": "SapSynk-AI"
     },
     {
       "index": "05",
-      "name": "ReliefStream",
-      "category": "DISASTER RESPONSE AI",
-      "lines": [
-        "Extracts & deduplicates social rescue",
-        "posts onto a live flood-rescue map."
-      ],
-      "stack": "FastAPI · Ollama · Leaflet",
-      "context": "Public · reliefstream"
-    },
-    {
-      "index": "06",
       "name": "AURA",
       "category": "EDGE AI + SAFETY",
+      "repo": "aura-core",
+      "url": "https://github.com/haresh-sai06/aura-core",
       "lines": [
-        "On-device driver-safety copilot with",
-        "signal fusion & local RAG alerts."
+        "On-device driver-safety prototype with camera-based drowsiness alerts."
       ],
-      "stack": "MediaPipe · ONNX · FastAPI",
-      "context": "TATA InnoVent · aura-core"
-    },
-    {
-      "index": "07",
-      "name": "AeroOps",
-      "category": "AVIATION ML + JAVA",
-      "lines": [
-        "Flight-delay & engine-life models on",
-        "1.66M flights via Spring Boot API."
-      ],
-      "stack": "PySpark · XGBoost · Spring Boot",
-      "context": "Public · aeroops-ml + java"
-    },
-    {
-      "index": "08",
-      "name": "REEL2Notes",
-      "category": "AGENTIC RAG PIPELINE",
-      "lines": [
-        "Turns tech reels into structured notes",
-        "with local vision models & search."
-      ],
-      "stack": "Python · Ollama · OCR · FastAPI",
-      "context": "Local-first · Obsidian + Anki"
+      "stack": "Python · MediaPipe · OpenCV · FastAPI WebSockets",
+      "context": "aura-core"
     }
   ]
 }

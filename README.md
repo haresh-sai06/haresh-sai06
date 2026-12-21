@@ -58,12 +58,12 @@ I build applied AI, multi-agent systems, spatial experiences, and full-stack pro
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/projects-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-  <img src="assets/projects-light.svg" width="100%" alt="Selected builds bento grid: Manastej mental-health platform, Nexa Ride ride-hailing app, Phalanx multi-persona QA and security testing, DocPilot hybrid-search RAG, ReliefStream flood rescue, AURA edge-AI driver safety, AeroOps aviation ML, and REEL2Notes agentic RAG pipeline.">
+  <img src="assets/projects-light.svg" width="100%" alt="Selected builds: DocPilot hybrid-search RAG over the FastAPI docs, REEL2Notes tech reels to study notes, Phalanx agentic QA and security testing, Foundry local-first agent platform, and AURA edge-AI driver safety. Each card names its GitHub repository.">
 </picture>
 
 **Portfolio:** [haresh-sainaath.live](https://haresh-sainaath.live/)
 
-**Explore the code:** [Manastej](https://github.com/haresh-sai06/manastej-landing-page) · [Phalanx](https://github.com/haresh-sai06/phalanx) · [DocPilot](https://github.com/haresh-sai06/docpilot-rag) · [ReliefStream](https://github.com/haresh-sai06/reliefstream) · [AURA](https://github.com/haresh-sai06/aura-core) · [AeroOps ML](https://github.com/haresh-sai06/aeroops-ml) · [AeroOps Java](https://github.com/haresh-sai06/aeroops-java) · [ForgeBot](https://github.com/haresh-sai06/LLM_Forgebot) · [Transaction Tracker](https://github.com/haresh-sai06/tracker-app) · [HomeRelay](https://github.com/haresh-sai06/homerelay) · [Lytic Sovereign Signal](https://github.com/haresh-sai06/lytic-sovereign-signal)
+**Explore the code:** [DocPilot](https://github.com/haresh-sai06/docpilot-rag) · [REEL2Notes](https://github.com/haresh-sai06/Reel2Notes) · [Phalanx](https://github.com/haresh-sai06/phalanx) · [Foundry](https://github.com/haresh-sai06/SapSynk-AI) · [AURA](https://github.com/haresh-sai06/aura-core)
 
 Other public builds include [Win-Clicky](https://github.com/haresh-sai06/Win-Clicky), [ClearStudy](https://github.com/haresh-sai06/clearstudy), [Mount Litera Zee School, Hosur](https://github.com/haresh-sai06/mount-litera-zee-hosur), the [SKCT timetable](https://github.com/haresh-sai06/staff-timetable-management), and [SwiftBus](https://github.com/haresh-sai06/swiftbus).
 
