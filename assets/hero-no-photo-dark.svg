@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Haresh Sainaath — AI &amp; ML Engineer. I build systems. Not just screens.">
+<title>Haresh Sainaath — AI &amp; ML Engineer. I build systems. Not just screens.</title>
+<defs>
+  <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="0.9" fill="#17171E"/>
+  </pattern>
+  <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FF5A1F" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#FF5A1F" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="accentSweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FF5A1F" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#FF5A1F" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .sans { font-family: system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes scan { 0% { transform: translateY(-40px); opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateY(310px); opacity: 0; } }
+  @keyframes phaseA { 0%,28% { opacity: 1; } 33%,95% { opacity: 0; } 100% { opacity: 1; } }
+  @keyframes phaseB { 0%,28% { opacity: 0; } 33%,61% { opacity: 1; } 66%,100% { opacity: 0; } }
+  @keyframes phaseC { 0%,61% { opacity: 0; } 66%,95% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes busMove { 0% { transform: translateX(-180px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(1180px); opacity: 0; } }
+  @keyframes orbitSpin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+  @keyframes orbitRev { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
+  @keyframes travel { from { stroke-dashoffset: var(--start); } to { stroke-dashoffset: var(--end); } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .scanline { animation: scan 6.5s ease-in-out infinite; }
+  .phase-a { animation: phaseA 12s ease-in-out infinite; }
+  .phase-b { animation: phaseB 12s ease-in-out infinite; }
+  .phase-c { animation: phaseC 12s ease-in-out infinite; }
+  .bus-pulse { animation: busMove 5.5s linear infinite; }
+  .orbit-cw { transform-origin: 966px 258px; animation: orbitSpin 28s linear infinite; }
+  .orbit-ccw { transform-origin: 966px 258px; animation: orbitRev 20s linear infinite; }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .pulse, .blink, .scanline, .phase-a, .phase-b, .phase-c, .bus-pulse, .orbit-cw, .orbit-ccw, .snake {
+      animation: none !important;
+    }
+    .phase-b, .phase-c { opacity: 0 !important; }
+    .phase-a { opacity: 1 !important; }
+  }
+</style>
+<rect width="1200" height="620" rx="18" fill="#09090B" stroke="#26262F" stroke-width="1.2"/>
+<rect x="1" y="1" width="1198" height="618" rx="17" fill="url(#dotgrid)"/>
+<line x1="36" y1="54" x2="1164" y2="54" stroke="#26262F" stroke-width="1"/>
+<rect x="36" y="21" width="10" height="10" rx="2" fill="#FF5A1F"/>
+<text class="mono" x="56" y="30" fill="#FAFAFA" font-size="11" letter-spacing="1.4" text-anchor="start" font-weight="600">SYS.ID // HS-06</text>
+<text class="mono" x="236" y="30" fill="#9A9AA6" font-size="11" letter-spacing="1.4" text-anchor="start" >COIMBATORE · IN</text>
+<circle class="pulse" cx="944" cy="26" r="4" fill="#FF5A1F"/>
+<text class="mono" x="1164" y="30" fill="#9A9AA6" font-size="10.5" letter-spacing="1.4" text-anchor="end" >STATUS: BUILDING SYSTEMS</text>
+<text class="mono" x="36" y="98" fill="#FF5A1F" font-size="11.5" letter-spacing="1.4" text-anchor="start" font-weight="600">01 // SYSTEMS OVER FEATURES.</text>
+<text class="sans" x="34" y="174" fill="#FAFAFA" font-size="76" font-weight="800" text-anchor="start" letter-spacing="-2.5">HARESH</text>
+<text class="sans" x="34" y="248" fill="#FAFAFA" font-size="76" font-weight="800" text-anchor="start" letter-spacing="-2.5">SAINAATH</text>
+<rect x="36" y="272" width="186" height="28" rx="6" fill="#24130D" stroke="#5C2614" stroke-width="1"/>
+<text class="mono" x="129" y="290" fill="#FF5A1F" font-size="11" letter-spacing="1.4" text-anchor="middle" font-weight="700">AI &amp; ML ENGINEER</text>
+<text class="mono" x="238" y="290" fill="#9A9AA6" font-size="11.5" letter-spacing="1.4" text-anchor="start" >SKCT · B.E. AI &amp; ML · 2024–2028</text>
+<text class="sans" x="36" y="344" fill="#FAFAFA" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.4">I build systems. </text>
+<text class="sans" x="244" y="344" fill="#9A9AA6" font-size="26" font-weight="500" text-anchor="start" letter-spacing="-0.4">Not just screens.</text>
+<rect x="36" y="374" width="706" height="128" rx="12" fill="#0D0D11" stroke="#383846" stroke-width="1"/>
+<line x1="36" y1="410" x2="742" y2="410" stroke="#26262F" stroke-width="1"/>
+<circle cx="56" cy="392" r="4" fill="#FF5A1F"/>
+<circle cx="71" cy="392" r="4" fill="#3F3F46"/>
+<circle cx="86" cy="392" r="4" fill="#3F3F46"/>
+<text class="mono" x="104" y="396" fill="#E4E4E7" font-size="11.5" letter-spacing="1.4" text-anchor="start" >haresh@sys ~ $ ./haresh --build</text>
+<text class="mono" x="724" y="396" fill="#FF5A1F" font-size="10" letter-spacing="1.4" text-anchor="end" >LIVE</text>
+<text class="mono" x="56" y="446" fill="#FF5A1F" font-size="14" font-weight="700">▸</text>
+<g class="phase-a"><text class="mono" x="76" y="446" fill="#FAFAFA" font-size="14.5">Multi-agent systems, hybrid RAG &amp; voice agents</text></g>
+<g class="phase-b"><text class="mono" x="76" y="446" fill="#FAFAFA" font-size="14.5">Frontend systems, motion design &amp; mobile apps</text></g>
+<g class="phase-c"><text class="mono" x="76" y="446" fill="#FAFAFA" font-size="14.5">APIs, edge AI, data pipelines &amp; desktop tools</text></g>
+<rect class="blink" x="714" y="433" width="8" height="15" rx="1" fill="#FF5A1F"/>
+<text class="mono" x="56" y="480" fill="#8E8E9A" font-size="11" letter-spacing="1.4" text-anchor="start" >Python · TypeScript · Next.js · React Native · FastAPI · Rust</text>
+<line x1="36" y1="524" x2="742" y2="524" stroke="#26262F" stroke-width="1"/>
+<text class="mono" x="36" y="546" fill="#636370" font-size="9.5" letter-spacing="1.4" text-anchor="start" >MODE</text>
+<text class="mono" x="36" y="564" fill="#D4D4D8" font-size="10.5" letter-spacing="1.4" text-anchor="start" >LEARNING / SHIPPING / REPEATING</text>
+<line x1="368" y1="534" x2="368" y2="568" stroke="#26262F" stroke-width="1"/>
+<text class="mono" x="388" y="546" fill="#636370" font-size="9.5" letter-spacing="1.4" text-anchor="start" >LOCATION</text>
+<text class="mono" x="388" y="564" fill="#D4D4D8" font-size="10.5" letter-spacing="1.4" text-anchor="start" >Coimbatore, India · Open to building globally</text>
+<rect x="780" y="78" width="384" height="486" rx="14" fill="#111115" stroke="#26262F" stroke-width="1.2"/>
+<text class="mono" x="800" y="106" fill="#9A9AA6" font-size="10" letter-spacing="1.4" text-anchor="start" >TOPOLOGY // LIVE</text>
+<text class="mono" x="1144" y="106" fill="#FF5A1F" font-size="10" letter-spacing="1.4" text-anchor="end" font-weight="600">@haresh-sai06</text>
+<line x1="800" y1="118" x2="1144" y2="118" stroke="#26262F" stroke-width="1"/>
+<rect x="800" y="134" width="344" height="288" rx="12" fill="#16161C" stroke="#26262F" stroke-width="1"/>
+<line x1="972" y1="150" x2="972" y2="406" stroke="#26262F" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="818" y1="276" x2="1126" y2="276" stroke="#26262F" stroke-width="1" stroke-dasharray="3 4"/>
+<circle cx="972" cy="276" r="112" fill="none" stroke="#383846" stroke-width="1" stroke-dasharray="4 6"/>
+<circle cx="972" cy="276" r="76" fill="none" stroke="#383846" stroke-width="1.2"/>
+<circle cx="972" cy="276" r="40" fill="#24130D" stroke="#FF5A1F" stroke-width="1.5"/>
+<g class="orbit-cw" style="transform-origin:972px 276px">
+  <path d="M972,164 A112,112 0 0,1 1069,220" fill="none" stroke="#FF5A1F" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="1069" cy="220" r="4.5" fill="#FF5A1F"/>
+  <circle cx="875" cy="332" r="3.5" fill="#FAFAFA"/>
+</g>
+<g class="orbit-ccw" style="transform-origin:972px 276px">
+  <path d="M896,276 A76,76 0 0,1 972,200" fill="none" stroke="#FAFAFA" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="896" cy="276" r="4" fill="#FF5A1F"/>
+</g>
+<text class="sans" x="972" y="286" fill="#FF5A1F" font-size="28" font-weight="800" text-anchor="middle" letter-spacing="1">HS</text>
+<text class="mono" x="812" y="156" fill="#9A9AA6" font-size="9.5" letter-spacing="1.4" text-anchor="start" >AGENTS</text>
+<text class="mono" x="1132" y="156" fill="#9A9AA6" font-size="9.5" letter-spacing="1.4" text-anchor="end" >RAG</text>
+<text class="mono" x="812" y="408" fill="#9A9AA6" font-size="9.5" letter-spacing="1.4" text-anchor="start" >MOBILE</text>
+<text class="mono" x="1132" y="408" fill="#9A9AA6" font-size="9.5" letter-spacing="1.4" text-anchor="end" >EDGE AI</text>
+<line x1="800" y1="444" x2="1144" y2="444" stroke="#26262F" stroke-width="1"/>
+<text class="mono" x="800" y="468" fill="#636370" font-size="9.5" letter-spacing="1.4" text-anchor="start" >ARCHITECTURE</text>
+<text class="sans" x="800" y="490" fill="#FAFAFA" font-size="15" font-weight="600" text-anchor="start" >End-to-End Applied AI &amp; Full-Stack</text>
+<rect x="800" y="512" width="106" height="24" rx="5" fill="#1A1A22" stroke="#2B2B36"/>
+<text class="mono" x="853" y="527" fill="#E4E4E7" font-size="9.2" letter-spacing="0.5" text-anchor="middle" >4,475 CONTRIBS</text>
+<rect x="914" y="512" width="106" height="24" rx="5" fill="#1A1A22" stroke="#2B2B36"/>
+<text class="mono" x="967" y="527" fill="#E4E4E7" font-size="9.5" letter-spacing="1.4" text-anchor="middle" >APP STORE</text>
+<rect x="1028" y="512" width="116" height="24" rx="5" fill="#24130D" stroke="#5C2614"/>
+<text class="mono" x="1086" y="527" fill="#FF5A1F" font-size="9.5" letter-spacing="1.4" text-anchor="middle" font-weight="600">OPEN TO BUILD</text>
+<line x1="36" y1="584" x2="1164" y2="584" stroke="#26262F" stroke-width="1"/>
+<text class="mono" x="36" y="605" fill="#636370" font-size="10" letter-spacing="1.4" text-anchor="start" >SYSTEMS SCALE. HACKS DON'T.</text>
+<text class="mono" x="1164" y="605" fill="#9A9AA6" font-size="10" letter-spacing="1.4" text-anchor="end" >@haresh-sai06 // 2026</text>
+</svg>

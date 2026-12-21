@@ -2,90 +2,191 @@
   "username": "haresh-sai06",
   "name": "Haresh Sainaath",
   "monogram": "HS",
+  "sys_id": "SYS.ID // HS-06",
   "role": "AI & ML ENGINEER",
   "role_line": "AI & ML Engineer",
-  "location": "COIMBATORE / INDIA",
-  "kicker": "HS / DIGITAL IDENTITY",
-  "status": "ALWAYS BUILDING SYSTEMS",
-  "headline_kicker": "01 / SYSTEMS OVER FEATURES.",
+  "location": "COIMBATORE · IN",
+  "status": "BUILDING SYSTEMS",
+  "headline_kicker": "01 // SYSTEMS OVER FEATURES.",
   "line_one": "I build systems.",
   "line_two": "Not just screens.",
-  "terminal": "$ ./haresh --build",
+  "terminal": "haresh@sys ~ $ ./haresh --build",
   "phases": [
-    "Frontend systems + motion design",
-    "APIs, data, and real-time tools",
-    "LLM retrieval and automation"
+    "Multi-agent systems, hybrid RAG & voice agents",
+    "Frontend systems, motion design & mobile apps",
+    "APIs, edge AI, data pipelines & desktop tools"
   ],
-  "stack_line": "Next.js · React · TypeScript · Python",
-  "learning": "LEARNING / SHIPPING / REPEATING",
+  "stack_line": "Python · TypeScript · Next.js · React Native · FastAPI · Rust",
   "school": "SKCT · B.E. AI & ML · 2024–2028",
   "school_detail": "Coimbatore, India · Open to building globally",
-  "footer": "SYSTEMS OVER FEATURES.",
-  "projects_kicker": "SELECTED WORK / PUBLIC BUILDS",
+  "learning": "LEARNING / SHIPPING / REPEATING",
+  "footer": "SYSTEMS SCALE. HACKS DON'T.",
+  "projects_kicker": "02 // SELECTED BUILDS & SHIPPED SYSTEMS",
   "projects_title": "From ideas to working systems.",
   "projects_footer": "BUILT WITH CURIOSITY. ENGINEERED WITH INTENT.",
-  "toolkit_kicker": "TOOLKIT / CONNECTED BY CURIOSITY",
+  "toolkit_kicker": "03 // ENGINEERING MATRIX",
   "toolkit_title": "Different tools. One builder.",
   "toolkit": [
     {
-      "title": "01 / INTELLIGENCE",
-      "lines": ["Python · LangChain", "RAG · retrieval", "Voice agents", "Model tooling"]
+      "index": "01",
+      "title": "INTELLIGENCE",
+      "subtitle": "Agents · Retrieval · Vision",
+      "tags": [
+        "Python",
+        "LangGraph",
+        "LangChain",
+        "RAG",
+        "Voice Agents",
+        "PyTorch",
+        "OpenCV",
+        "ONNX"
+      ]
     },
     {
-      "title": "02 / EXPERIENCES",
-      "lines": ["Next.js · React", "TypeScript · Tailwind", "Framer Motion · GSAP", "Flutter · React Native"]
+      "index": "02",
+      "title": "EXPERIENCES",
+      "subtitle": "Web · Mobile · Motion",
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "React Native",
+        "Flutter",
+        "Framer Motion",
+        "GSAP"
+      ]
     },
     {
-      "title": "03 / DATA",
-      "lines": ["Node.js · FastAPI", "Supabase · Firebase", "PostgreSQL · Prisma", "SQLite"]
+      "index": "03",
+      "title": "DATA & APIs",
+      "subtitle": "Backends · Search · Storage",
+      "tags": [
+        "FastAPI",
+        "Node.js",
+        "Spring Boot",
+        "Supabase",
+        "PostgreSQL",
+        "Qdrant",
+        "Firebase",
+        "SQLite"
+      ]
     },
     {
-      "title": "04 / SYSTEMS",
-      "lines": ["Rust · Tauri", "Desktop tools", "Edge-ready APIs", "CI and deploys"]
+      "index": "04",
+      "title": "SYSTEMS",
+      "subtitle": "Desktop · Cloud · Delivery",
+      "tags": [
+        "Rust",
+        "Tauri",
+        "Docker",
+        "AWS",
+        "Azure",
+        "GCP",
+        "GitHub Actions",
+        "CI/CD"
+      ]
+    }
+  ],
+  "flagships": [
+    {
+      "index": "01",
+      "name": "Manastej",
+      "badge": "TECHNICAL LEAD · LIVE SITE",
+      "lines": [
+        "Mental-health platform spanning web, mobile, admin, and hiring apps,",
+        "alongside the live Next.js marketing site and MVP tour."
+      ],
+      "stack": [
+        "Next.js",
+        "React Native",
+        "Expo",
+        "Supabase"
+      ],
+      "meta": "manastej-landing-page · In progress"
+    },
+    {
+      "index": "02",
+      "name": "Nexa Ride",
+      "badge": "SHIPPED · APPLE APP STORE",
+      "lines": [
+        "Ride-hailing mobile app with end-to-end booking flows across 15+ screens,",
+        "built at Dendo and handed off to production maintenance."
+      ],
+      "stack": [
+        "React Native",
+        "AWS",
+        "REST APIs"
+      ],
+      "meta": "Dendo · Apple App Store"
     }
   ],
   "projects": [
     {
-      "name": "Manastej",
-      "category": "01 / LIVE WEBSITE",
-      "lines": ["A Next.js marketing site with public", "pages and a one-minute MVP tour."],
-      "stack": "Next.js / React / TypeScript",
-      "context": "Live · manastej-landing-page"
+      "index": "03",
+      "name": "Phalanx",
+      "category": "AGENTIC QA + SECURITY",
+      "lines": [
+        "Multi-persona agents drive Playwright",
+        "sessions to test flows & flag bugs."
+      ],
+      "stack": "LangGraph · Playwright · MCP",
+      "context": "HackFusion 2026 · 20/20 runs"
     },
     {
+      "index": "04",
+      "name": "DocPilot",
+      "category": "HYBRID-SEARCH RAG",
+      "lines": [
+        "FastAPI docs Q&A with BM25 + Qdrant",
+        "hybrid search, reranking & citations."
+      ],
+      "stack": "LangGraph · Qdrant · FastAPI",
+      "context": "Recall@10 0.97 · docpilot-rag"
+    },
+    {
+      "index": "05",
       "name": "ReliefStream",
-      "category": "02 / AI & ML",
-      "lines": ["Flood rescue requests with extraction,", "deduplication, a map, and volunteers."],
-      "stack": "Python / FastAPI / Leaflet",
+      "category": "DISASTER RESPONSE AI",
+      "lines": [
+        "Extracts & deduplicates social rescue",
+        "posts onto a live flood-rescue map."
+      ],
+      "stack": "FastAPI · Ollama · Leaflet",
       "context": "Public · reliefstream"
     },
     {
-      "name": "ForgeBot",
-      "category": "03 / LLM SYSTEMS",
-      "lines": ["A builder prototype with local document", "ingestion and short retained notes."],
-      "stack": "React / Vite / Python",
-      "context": "Public · LLM_Forgebot"
+      "index": "06",
+      "name": "AURA",
+      "category": "EDGE AI + SAFETY",
+      "lines": [
+        "On-device driver-safety copilot with",
+        "signal fusion & local RAG alerts."
+      ],
+      "stack": "MediaPipe · ONNX · FastAPI",
+      "context": "TATA InnoVent · aura-core"
     },
     {
-      "name": "Transaction Tracker",
-      "category": "04 / MOBILE",
-      "lines": ["Local debit and credit records with", "an SMS transaction parser."],
-      "stack": "Flutter / Dart / Riverpod",
-      "context": "Public · tracker-app"
+      "index": "07",
+      "name": "AeroOps",
+      "category": "AVIATION ML + JAVA",
+      "lines": [
+        "Flight-delay & engine-life models on",
+        "1.66M flights via Spring Boot API."
+      ],
+      "stack": "PySpark · XGBoost · Spring Boot",
+      "context": "Public · aeroops-ml + java"
     },
     {
-      "name": "HomeRelay",
-      "category": "05 / FULL-STACK",
-      "lines": ["A household task board where ownership", "moves only after an accepted handoff."],
-      "stack": "Python / FastAPI / SQLite",
-      "context": "Public · homerelay"
-    },
-    {
-      "name": "Lytic Sovereign Signal",
-      "category": "06 / LIVE WEBSITE",
-      "lines": ["A company site with scroll-driven", "logistics storytelling and contact."],
-      "stack": "Next.js / TypeScript / GSAP",
-      "context": "Public · lytic-sovereign-signal"
+      "index": "08",
+      "name": "REEL2Notes",
+      "category": "AGENTIC RAG PIPELINE",
+      "lines": [
+        "Turns tech reels into structured notes",
+        "with local vision models & search."
+      ],
+      "stack": "Python · Ollama · OCR · FastAPI",
+      "context": "Local-first · Obsidian + Anki"
     }
   ]
 }
